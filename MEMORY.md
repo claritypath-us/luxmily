@@ -6,7 +6,7 @@ change contradicts something here, trust the change and update this file.
 
 ## Project
 
-**Luxmi.ly — Budget Optima** at `~/codebox/luxmily`. A **budget optimizer, NOT
+**Luxmi.ly — Budget Optima** at `~/codebox/claritypath/luxmily`. A **budget optimizer, NOT
 an expense tracker.** No backend, no account linking — everything is client-side
 (React 18 + Vite 5 + TS strict + Tailwind + zustand), state in `localStorage`,
 deployed to GitHub Pages.
